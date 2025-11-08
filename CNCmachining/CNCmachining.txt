@@ -1,0 +1,59 @@
+If you want to become a subject matter expert (SME) in CNC machining...
+
+Here’s a roadmap by category with subtopics you should study:
+
+🧠 1. Machining Fundamentals
+**These are the “physics” and “geometry” of cutting — the foundation for all advanced knowledge**
+
+a. Material removal theory — chip formation, cutting forces, surface finish, tool deflection
+b. Feeds and speeds — surface footage, chip load per tooth, spindle speed formulas
+c. Cutting mechanics by material — steel, aluminum, titanium, Inconel, plastics, etc.
+d. Coolant/lubrication methods — flood, mist, through-spindle, dry machining
+e. Workholding principles — clamping forces, distortion, soft jaws, vises, chucks, vacuum fixtures
+f. GD&T & blueprint reading — feature control frames, datums, profile tolerances, true position
+
+
+---
+Machining Fundamentals
+
+a. Material removal theory
+Source: https://www.egr.msu.edu/~pkwon/me478/machining.pdf?utm_source=chatgpt.com
+
+1.Check out ss1.png for rake angle and shear angle terminology.
+2.Conclusion drawn from slideshow: As shear angle increases (10 to 35 deg), shear strain in chip
+(gamma) decreases (5 to 2).
+3. Merchant's equation in ss2.png
+4. As rake angle increases, shear plane angle increases. Means that shear strain is lessened in chips.
+5. A higher shear plane angle means less of a shear plane area. Good.
+6. This translates into having the angle of the tool be as horizontal as allowable.
+What I learned from the practice problem:
+7. You can get the shear plane angle from dividing the feed rate by chip thickness, then
+including the rake angle in some equation.
+
+CONCLUSION: We want a large shear plane angle (shown in ss1.png), 
+which means you shouldn't come up vertical
+with your insert and tool (0 deg rake angle) when removing material.
+
+Source: https://www.cnccookbook.com/material-removal-rate-optimizing-mrr-for-bigger-profits/
+
+**easy to digest**
+Article about optimizing Material Removal Rate (MRR)
+
+1. MMR is one of the most important metrics for any shop to optimize.
+2. We generally want to move the most material in the least time in the safest way and
+sustainable way.
+3. MRR for turning: D.O.C * cutting speed (SFM) * feed rate (dist./rev)
+4. MRR for milling: Axial D.O.C * radial D.O.C * feed rate
+5. MRR for grinding = D.O.C x Width of Cut x Feed Rate
+Strategies for milling a pocket the fastest
+6. Lowest: Using a solid endmill
+7. Medium: Using a corncob (serrated) endmill 
+8. Highest: Using a large indexable endmill (indexable means endmill with replaceable
+inserts, and they can be flipped and indexed to a new side)
+9. Adding HSM (high speed milling) paths to these tools (which is just a strategy where
+you take light cuts but fast feeds and speeds as opposed to heavy slow cuts) makes for
+a higher MMR
+10. Bigger tools may deliver longer tool life too.
+11. This article goes into MRR for milling.
+<>left off at "Determining the Ideal Tool for Material Removal Rate" header</>
+12. 

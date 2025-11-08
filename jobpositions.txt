@@ -1,0 +1,40 @@
+First commit
+
+Position - 
+CNC Programmer in Lebanon IN, $85,000 - $100,000
+
+Responsibilities: 
+* Assist in programming, setting up, and operating 5-axis simultaneous
+CNC milling machines, 3-axis CNC milling machines, lathes, and other
+machining equipment involving precision tolerances, as necessary. 
+
+📋 Did this at Master Power. Spend more time studying programs from the 300I. Copy some
+programs and drawings to analyze.
+
+
+* Act as subject matter expert on all things CNC machining., 
+
+📋 Look at CNCmachining.txt
+
+* Conduct manufacturability reviews with customers to learn
+about the end use of the product, focusing on critical features
+and tolerances. 
+* Conduct special studies involving manufacturing methods, rates,
+and estimates for new business.
+* Investigate various types of new machines & equipment for production. 
+* Assist in determining processing methods, tooling, and the most
+cost-effective operation to support the CNC department.
+* Generate work instructions for production processes and equipment,
+including set-up sheets for 
+operators
+
+
+Requirements:
+* Experience working in a manufacturing environment, specifically
+in a metal cutting job shop with R&D projects. 
+* Blueprint reading experience, including GD&T. 
+* Experience with Solidworks and MasterCam required. 
+* Programming experience (not editing or revising an existing
+program) -5 axis CNC mills. 
+* GD&T, blue print reading and understanding how the components will
+work in a system
